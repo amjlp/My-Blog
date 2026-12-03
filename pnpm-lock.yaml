@@ -13,7 +13,7 @@ importers:
         version: 7.3.0(chokidar@3.6.0)
       hexo-butterfly-extjs:
         specifier: ^1.5.8
-        version: 1.5.8(marked@18.1.1)(preact@8.1.0)(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
+        version: 1.5.8(marked@18.1.1)(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
       hexo-generator-archive:
         specifier: ^2.0.0
         version: 2.0.0
@@ -48,8 +48,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       hexo-theme-butterfly:
-        specifier: ^5.7.0
-        version: 5.7.0
+        specifier: ^5.7.3
+        version: 5.7.3
       hexo-theme-landscape:
         specifier: ^1.0.0
         version: 1.1.0
@@ -1519,8 +1519,8 @@ packages:
     resolution: {integrity: sha512-u4s0ty9Aew6jV+a9oMrXBwhrRpUQ0U8PWM/88a5aHgDru58VY81mVrxOFxs788NAsWQ8OvsJtF5m7mnXoRnSIA==}
     engines: {node: '>=12.13.0'}
 
-  hexo-theme-butterfly@5.7.0:
-    resolution: {integrity: sha512-MDPlFHbgXRS7OmFYOZfFmA9ehFIkXN6Us1VjCaMI1MDgmJ+IKyMEQeAJBiH6rTUd0gt+d09+ppx87ZMx0S0iUw==}
+  hexo-theme-butterfly@5.7.3:
+    resolution: {integrity: sha512-yMzQVh/ZwkvL3qgBDUvy1n9VAnCzkc3murKXTTCLFyAC22Un3ezQvYUCGAxzN3DcmKG9Jj6sm9neM6316uNX5w==}
 
   hexo-theme-landscape@1.1.0:
     resolution: {integrity: sha512-nszjixBEiEDZjf7glAGbHg0nKGHZdUDwzFVVdRDeu4FeHfGcY5CZNl9sF4vSligjnD8IwFXpDfx5E+GRmNKvWg==}
@@ -1971,8 +1971,8 @@ packages:
   moment-timezone@0.5.48:
     resolution: {integrity: sha512-f22b8LV1gbTO2ms2j2z13MuPogNoh5UzxL3nzNAYKGraILnbGc9NEE6dyiiiLv46DGRb8A4kg8UKWLjPthxBHw==}
 
-  moment-timezone@0.6.5:
-    resolution: {integrity: sha512-KKzZAxGv2Qx4cnk6eSlvf4C+DLFW52vmMY5MN7UARY7GONbozkutylQG3DrrtmLCTXdQ5XZrqao9cI16bLFzXA==}
+  moment-timezone@0.6.6:
+    resolution: {integrity: sha512-LF5AAYsMduXFW2ungr/D9JqNq9ykZyhWgYG6wFtdGZW5ZlBDTBgTUFqW8EC7Fa+Dvs3IMZxlWkSR09sW2D/+0w==}
 
   moment@2.31.0:
     resolution: {integrity: sha512-0acOTfMiWOheYS4eoWb80yYMb/JLvVv9SHbs2PehaDzfUG0Bw855SKyk0IKTnPGa5+U2bmi3W68l1+sGLX/pvw==}
@@ -3881,12 +3881,11 @@ snapshots:
       asap: 2.0.6
       wrappy: 1.0.2
 
-  disqusjs@3.2.2(preact@8.1.0)(react-dom@15.7.0(react@15.7.0))(react@15.7.0):
+  disqusjs@3.2.2(react-dom@15.7.0(react@15.7.0))(react@15.7.0):
     dependencies:
       foxact: 0.3.12(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
       foxts: 5.9.1
     optionalDependencies:
-      preact: 8.1.0
       react: 15.7.0
     transitivePeerDependencies:
       - react-dom
@@ -4333,7 +4332,7 @@ snapshots:
 
   he@0.5.0: {}
 
-  hexo-butterfly-extjs@1.5.8(marked@18.1.1)(preact@8.1.0)(react-dom@15.7.0(react@15.7.0))(react@15.7.0):
+  hexo-butterfly-extjs@1.5.8(marked@18.1.1)(react-dom@15.7.0(react@15.7.0))(react@15.7.0):
     dependencies:
       '@docsearch/css': 4.7.1
       '@docsearch/js': 4.7.1
@@ -4350,7 +4349,7 @@ snapshots:
       blueimp-md5: 2.19.0
       butterfly-extsrc: 1.1.6
       chart.js: 4.5.1
-      disqusjs: 3.2.2(preact@8.1.0)(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
+      disqusjs: 3.2.2(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
       gitalk: 1.8.0(react-dom@15.7.0(react@15.7.0))(react@15.7.0)
       instant.page: 5.2.0
       katex: 0.18.10
@@ -4477,12 +4476,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hexo-theme-butterfly@5.7.0:
+  hexo-theme-butterfly@5.7.3:
     dependencies:
       hexo-renderer-pug: 3.0.0
       hexo-renderer-stylus: 3.0.1
       hexo-util: 4.0.0
-      moment-timezone: 0.6.5
+      moment-timezone: 0.6.6
     transitivePeerDependencies:
       - supports-color
 
@@ -5023,7 +5022,7 @@ snapshots:
     dependencies:
       moment: 2.31.0
 
-  moment-timezone@0.6.5:
+  moment-timezone@0.6.6:
     dependencies:
       moment: 2.31.0
 
